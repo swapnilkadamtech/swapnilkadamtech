@@ -44,15 +44,6 @@
 - REST API development, PostgreSQL and idempotency.
 - Webhook signature verification and duplicate event prevention.
 
-**2. URL Shortener**
-- Developed using Java and Spring Boot.
-- Unique short URL generation.
-- REST APIs and PostgreSQL integration.
-
-**3. API Key Management System**
-- Backend-focused project.
-- Secure API key generation and management.
-- Authentication, authorization and access control.
 
 ---
 
